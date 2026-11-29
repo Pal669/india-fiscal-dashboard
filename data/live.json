@@ -241,7 +241,7 @@
    "INR=X": {
     "label": "USD/INR",
     "unit": "INR per USD",
-    "last": 92.99,
+    "last": 92.98,
     "as_of": "2026-11-29",
     "chg_1y_pct": 4.3,
     "chg_1m_pct": -2.3,
@@ -456,7 +456,7 @@
      ],
      [
       "2026-11-29",
-      92.99
+      92.98
      ]
     ]
    },
@@ -700,5 +700,5 @@
   "market": "ok",
   "rbi_watch": "ok"
  },
- "fetched_at": "2026-11-29 11:11 UTC"
+ "fetched_at": "2026-11-29 19:39 UTC"
 }
