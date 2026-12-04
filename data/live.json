@@ -241,10 +241,10 @@
    "INR=X": {
     "label": "USD/INR",
     "unit": "INR per USD",
-    "last": 92.9,
+    "last": 92.97,
     "as_of": "2026-12-04",
-    "chg_1y_pct": 3.0,
-    "chg_1m_pct": -1.7,
+    "chg_1y_pct": 3.1,
+    "chg_1m_pct": -1.6,
     "points": [
      [
       "2025-12-10",
@@ -452,17 +452,17 @@
      ],
      [
       "2026-12-04",
-      92.9
+      92.97
      ]
     ]
    },
    "BZ=F": {
     "label": "Brent crude (front month)",
     "unit": "USD per barrel",
-    "last": 89.57,
+    "last": 88.31,
     "as_of": "2026-12-04",
-    "chg_1y_pct": 42.9,
-    "chg_1m_pct": -5.3,
+    "chg_1y_pct": 39.6,
+    "chg_1m_pct": -6.7,
     "points": [
      [
       "2025-12-05",
@@ -666,7 +666,7 @@
      ],
      [
       "2026-12-04",
-      89.57
+      88.31
      ]
     ]
    }
@@ -674,12 +674,37 @@
  },
  "rbi_watch": {
   "feed": "https://www.rbi.org.in/pressreleases_rss.xml",
-  "items": []
+  "items": [
+   {
+    "title": "Auction of State Government Securities",
+    "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64131",
+    "date": "Fri, 04 Dec 2026 19:15:00",
+    "first_seen": "2026-12-04 14:07 UTC"
+   },
+   {
+    "title": "Rate of interest on Government of India Floating Rate Bond 2031",
+    "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64128",
+    "date": "Fri, 04 Dec 2026 17:55:00",
+    "first_seen": "2026-12-04 14:07 UTC"
+   },
+   {
+    "title": "Auction of 91-Day, 182-Day and 364-Day Treasury Bills",
+    "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64125",
+    "date": "Fri, 04 Dec 2026 17:30:00",
+    "first_seen": "2026-12-04 14:07 UTC"
+   },
+   {
+    "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
+    "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64124",
+    "date": "Fri, 04 Dec 2026 17:00:00",
+    "first_seen": "2026-12-04 14:07 UTC"
+   }
+  ]
  },
  "status": {
   "world_bank": "ok",
   "market": "ok",
   "rbi_watch": "ok"
  },
- "fetched_at": "2026-12-04 03:41 UTC"
+ "fetched_at": "2026-12-04 14:07 UTC"
 }
