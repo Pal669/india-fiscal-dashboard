@@ -241,10 +241,10 @@
    "INR=X": {
     "label": "USD/INR",
     "unit": "INR per USD",
-    "last": 92.42,
-    "as_of": "2026-12-12",
-    "chg_1y_pct": 2.9,
-    "chg_1m_pct": -1.7,
+    "last": 92.32,
+    "as_of": "2026-12-13",
+    "chg_1y_pct": 2.8,
+    "chg_1m_pct": -1.8,
     "points": [
      [
       "2025-12-11",
@@ -455,23 +455,19 @@
       92.97
      ],
      [
-      "2026-12-12",
-      92.42
+      "2026-12-13",
+      92.32
      ]
     ]
    },
    "BZ=F": {
     "label": "Brent crude (front month)",
     "unit": "USD per barrel",
-    "last": 84.77,
+    "last": 83.04,
     "as_of": "2026-12-11",
-    "chg_1y_pct": 38.7,
-    "chg_1m_pct": -8.6,
+    "chg_1y_pct": 37.1,
+    "chg_1m_pct": -10.5,
     "points": [
-     [
-      "2025-12-12",
-      61.12
-     ],
      [
       "2025-12-19",
       60.47
@@ -670,7 +666,7 @@
      ],
      [
       "2026-12-11",
-      84.77
+      83.04
      ]
     ]
    }
@@ -680,22 +676,22 @@
   "feed": "https://www.rbi.org.in/pressreleases_rss.xml",
   "items": [
    {
-    "title": "Auction of Government of India Dated Securities",
-    "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64029",
-    "date": "Mon, 23 Nov 2026 17:45:00",
-    "first_seen": "2026-12-11 18:52 UTC"
+    "title": "Auction of State Government Securities",
+    "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64188",
+    "date": "Fri, 11 Dec 2026 18:40:00",
+    "first_seen": "2026-12-13 20:33 UTC"
    },
    {
-    "title": "State Government Securities - Full Auction Result",
-    "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64027",
-    "date": "Mon, 23 Nov 2026 16:50:00",
-    "first_seen": "2026-12-11 18:52 UTC"
+    "title": "Auction of 91-Day, 182-Day and 364-Day Treasury Bills",
+    "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64182",
+    "date": "Fri, 11 Dec 2026 17:30:00",
+    "first_seen": "2026-12-13 20:33 UTC"
    },
    {
-    "title": "Result of Yield/Price Based Auction of State Government Securities",
-    "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64024",
-    "date": "Mon, 23 Nov 2026 15:05:00",
-    "first_seen": "2026-12-11 18:52 UTC"
+    "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
+    "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64180",
+    "date": "Fri, 11 Dec 2026 17:00:00",
+    "first_seen": "2026-12-13 20:33 UTC"
    }
   ]
  },
@@ -704,5 +700,5 @@
   "market": "ok",
   "rbi_watch": "ok"
  },
- "fetched_at": "2026-12-12 10:49 UTC"
+ "fetched_at": "2026-12-13 20:33 UTC"
 }
