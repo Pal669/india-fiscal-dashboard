@@ -3,6 +3,27 @@
   "source": "World Bank WDI (IMF Government Finance Statistics for the fiscal series)",
   "lastupdated": "2026-11-11",
   "series": {
+   "GC.NLD.TOTL.GD.ZS": {
+    "label": "Central govt net lending / borrowing",
+    "unit": "% of GDP",
+    "data": {
+     "2005": -3.23146948310993,
+     "2006": -2.26402820004874,
+     "2007": -0.479110412536923,
+     "2008": -4.97258655315357,
+     "2009": -5.51353416873553,
+     "2010": -3.48058118972693,
+     "2011": -3.20649564885787,
+     "2012": -3.7644761333206,
+     "2013": -4.06573304249265,
+     "2014": -3.24743717876857,
+     "2015": -2.77580962011863,
+     "2016": -2.41851614428797,
+     "2017": -2.55426517252434,
+     "2018": -2.30328908296065,
+     "2022": -5.2600268875823
+    }
+   },
    "GC.REV.XGRT.GD.ZS": {
     "label": "Central govt revenue (excl. grants)",
     "unit": "% of GDP",
@@ -438,10 +459,10 @@
    "BZ=F": {
     "label": "Brent crude (front month)",
     "unit": "USD per barrel",
-    "last": 83.88,
+    "last": 84.98,
     "as_of": "2026-12-16",
-    "chg_1y_pct": 42.4,
-    "chg_1m_pct": -9.3,
+    "chg_1y_pct": 44.2,
+    "chg_1m_pct": -8.1,
     "points": [
      [
       "2025-12-17",
@@ -645,7 +666,7 @@
      ],
      [
       "2026-12-16",
-      83.88
+      84.98
      ]
     ]
    }
@@ -685,5 +706,5 @@
   "market": "ok",
   "rbi_watch": "ok"
  },
- "fetched_at": "2026-12-16 16:30 UTC"
+ "fetched_at": "2026-12-16 23:37 UTC"
 }
