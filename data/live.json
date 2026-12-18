@@ -241,10 +241,10 @@
    "INR=X": {
     "label": "USD/INR",
     "unit": "INR per USD",
-    "last": 92.27,
+    "last": 92.31,
     "as_of": "2026-12-18",
     "chg_1y_pct": 2.1,
-    "chg_1m_pct": -1.3,
+    "chg_1m_pct": -1.2,
     "points": [
      [
       "2025-12-24",
@@ -452,17 +452,17 @@
      ],
      [
       "2026-12-18",
-      92.27
+      92.31
      ]
     ]
    },
    "BZ=F": {
     "label": "Brent crude (front month)",
     "unit": "USD per barrel",
-    "last": 87.47,
+    "last": 87.16,
     "as_of": "2026-12-18",
-    "chg_1y_pct": 46.6,
-    "chg_1m_pct": -4.9,
+    "chg_1y_pct": 45.7,
+    "chg_1m_pct": -5.2,
     "points": [
      [
       "2025-12-19",
@@ -666,7 +666,7 @@
      ],
      [
       "2026-12-18",
-      87.47
+      87.16
      ]
     ]
    }
@@ -676,10 +676,16 @@
   "feed": "https://www.rbi.org.in/pressreleases_rss.xml",
   "items": [
    {
-    "title": "Conversion/Switch of Government of India Dated Securities",
-    "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64206",
-    "date": "Wed, 16 Dec 2026 17:40:00",
-    "first_seen": "2026-12-16 16:30 UTC"
+    "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
+    "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64221",
+    "date": "Fri, 18 Dec 2026 17:00:00",
+    "first_seen": "2026-12-18 11:43 UTC"
+   },
+   {
+    "title": "Minutes of the Monetary Policy Committee Meeting, December 2 to 4, 2026",
+    "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220",
+    "date": "Fri, 18 Dec 2026 17:00:00",
+    "first_seen": "2026-12-18 11:43 UTC"
    }
   ]
  },
@@ -688,5 +694,5 @@
   "market": "ok",
   "rbi_watch": "ok"
  },
- "fetched_at": "2026-12-18 04:07 UTC"
+ "fetched_at": "2026-12-18 11:43 UTC"
 }
