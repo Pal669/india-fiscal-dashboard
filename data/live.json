@@ -155,6 +155,33 @@
      "2025": 345367955303500
     }
    },
+   "NY.GDP.MKTP.CD": {
+    "label": "Nominal GDP (US$)",
+    "unit": "US$",
+    "data": {
+     "2005": 820383763511.445,
+     "2006": 940259888787.721,
+     "2007": 1216736438834.96,
+     "2008": 1198895139005.92,
+     "2009": 1341888016994.9,
+     "2010": 1675615519484.96,
+     "2011": 1823051829894.55,
+     "2012": 1827637590410.41,
+     "2013": 1856721507621.58,
+     "2014": 2039126479154.52,
+     "2015": 2103588360044.94,
+     "2016": 2294796885663.16,
+     "2017": 2651474262755.45,
+     "2018": 2702929641648.74,
+     "2019": 2835606256558.19,
+     "2020": 2674851578587.27,
+     "2021": 3167270623260.47,
+     "2022": 3257326738089.27,
+     "2023": 3511701744072.44,
+     "2024": 3759774813082.04,
+     "2025": 3908963178796.46
+    }
+   },
    "FP.CPI.TOTL.ZG": {
     "label": "CPI inflation",
     "unit": "%",
@@ -214,7 +241,7 @@
    "INR=X": {
     "label": "USD/INR",
     "unit": "INR per USD",
-    "last": 92.32,
+    "last": 92.36,
     "as_of": "2026-12-21",
     "chg_1y_pct": 3.1,
     "chg_1m_pct": -1.0,
@@ -425,17 +452,17 @@
      ],
      [
       "2026-12-21",
-      92.32
+      92.36
      ]
     ]
    },
    "BZ=F": {
     "label": "Brent crude (front month)",
     "unit": "USD per barrel",
-    "last": 88.32,
+    "last": 88.44,
     "as_of": "2026-12-21",
-    "chg_1y_pct": 42.3,
-    "chg_1m_pct": -4.0,
+    "chg_1y_pct": 42.5,
+    "chg_1m_pct": -3.8,
     "points": [
      [
       "2025-12-22",
@@ -639,7 +666,7 @@
      ],
      [
       "2026-12-21",
-      88.32
+      88.44
      ]
     ]
    }
@@ -648,6 +675,12 @@
  "rbi_watch": {
   "feed": "https://www.rbi.org.in/pressreleases_rss.xml",
   "items": [
+   {
+    "title": "Auction of Government of India Dated Securities",
+    "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64231",
+    "date": "Mon, 21 Dec 2026 17:55:00",
+    "first_seen": "2026-12-21 13:44 UTC"
+   },
    {
     "title": "Auction of State Government Securities",
     "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64223",
@@ -659,18 +692,6 @@
     "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64222",
     "date": "Fri, 18 Dec 2026 17:30:00",
     "first_seen": "2026-12-18 17:01 UTC"
-   },
-   {
-    "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
-    "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64221",
-    "date": "Fri, 18 Dec 2026 17:00:00",
-    "first_seen": "2026-12-18 11:43 UTC"
-   },
-   {
-    "title": "Minutes of the Monetary Policy Committee Meeting, December 2 to 4, 2026",
-    "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220",
-    "date": "Fri, 18 Dec 2026 17:00:00",
-    "first_seen": "2026-12-18 11:43 UTC"
    }
   ]
  },
@@ -679,5 +700,5 @@
   "market": "ok",
   "rbi_watch": "ok"
  },
- "fetched_at": "2026-12-21 04:32 UTC"
+ "fetched_at": "2026-12-21 13:44 UTC"
 }
