@@ -241,10 +241,10 @@
    "INR=X": {
     "label": "USD/INR",
     "unit": "INR per USD",
-    "last": 92.41,
+    "last": 92.79,
     "as_of": "2026-12-22",
-    "chg_1y_pct": 3.2,
-    "chg_1m_pct": -0.3,
+    "chg_1y_pct": 3.6,
+    "chg_1m_pct": 0.1,
     "points": [
      [
       "2025-12-29",
@@ -452,17 +452,17 @@
      ],
      [
       "2026-12-22",
-      92.41
+      92.79
      ]
     ]
    },
    "BZ=F": {
     "label": "Brent crude (front month)",
     "unit": "USD per barrel",
-    "last": 88.48,
+    "last": 90.51,
     "as_of": "2026-12-22",
-    "chg_1y_pct": 42.5,
-    "chg_1m_pct": -4.4,
+    "chg_1y_pct": 45.8,
+    "chg_1m_pct": -2.2,
     "points": [
      [
       "2025-12-23",
@@ -666,7 +666,7 @@
      ],
      [
       "2026-12-22",
-      88.48
+      90.51
      ]
     ]
    }
@@ -675,6 +675,18 @@
  "rbi_watch": {
   "feed": "https://www.rbi.org.in/pressreleases_rss.xml",
   "items": [
+   {
+    "title": "State Government Securities - Full Auction Result",
+    "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64238",
+    "date": "Tue, 22 Dec 2026 17:00:00",
+    "first_seen": "2026-12-22 13:07 UTC"
+   },
+   {
+    "title": "Result of Yield/Price Based Auction of State Government Securities",
+    "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64237",
+    "date": "Tue, 22 Dec 2026 15:50:00",
+    "first_seen": "2026-12-22 13:07 UTC"
+   },
    {
     "title": "Auction of Government of India Dated Securities",
     "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64231",
@@ -688,5 +700,5 @@
   "market": "ok",
   "rbi_watch": "ok"
  },
- "fetched_at": "2026-12-22 04:44 UTC"
+ "fetched_at": "2026-12-22 13:07 UTC"
 }
