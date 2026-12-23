@@ -241,10 +241,10 @@
    "INR=X": {
     "label": "USD/INR",
     "unit": "INR per USD",
-    "last": 92.88,
+    "last": 92.83,
     "as_of": "2026-12-23",
-    "chg_1y_pct": 3.7,
-    "chg_1m_pct": -0.0,
+    "chg_1y_pct": 3.6,
+    "chg_1m_pct": -0.1,
     "points": [
      [
       "2025-12-30",
@@ -452,17 +452,17 @@
      ],
      [
       "2026-12-23",
-      92.88
+      92.83
      ]
     ]
    },
    "BZ=F": {
     "label": "Brent crude (front month)",
     "unit": "USD per barrel",
-    "last": 89.02,
+    "last": 88.64,
     "as_of": "2026-12-23",
-    "chg_1y_pct": 42.7,
-    "chg_1m_pct": -0.4,
+    "chg_1y_pct": 42.1,
+    "chg_1m_pct": -0.8,
     "points": [
      [
       "2025-12-24",
@@ -666,7 +666,7 @@
      ],
      [
       "2026-12-23",
-      89.02
+      88.64
      ]
     ]
    }
@@ -675,6 +675,12 @@
  "rbi_watch": {
   "feed": "https://www.rbi.org.in/pressreleases_rss.xml",
   "items": [
+   {
+    "title": "Treasury Bills: Full Auction Result",
+    "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64246",
+    "date": "Wed, 23 Dec 2026 15:40:00",
+    "first_seen": "2026-12-23 18:22 UTC"
+   },
    {
     "title": "State Government Securities - Full Auction Result",
     "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64238",
@@ -694,5 +700,5 @@
   "market": "ok",
   "rbi_watch": "ok"
  },
- "fetched_at": "2026-12-23 09:19 UTC"
+ "fetched_at": "2026-12-23 18:22 UTC"
 }
