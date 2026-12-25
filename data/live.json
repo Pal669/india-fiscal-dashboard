@@ -241,10 +241,10 @@
    "INR=X": {
     "label": "USD/INR",
     "unit": "INR per USD",
-    "last": 92.83,
+    "last": 92.93,
     "as_of": "2026-12-25",
-    "chg_1y_pct": 3.0,
-    "chg_1m_pct": 0.6,
+    "chg_1y_pct": 3.1,
+    "chg_1m_pct": 0.8,
     "points": [
      [
       "2026-01-02",
@@ -452,17 +452,17 @@
      ],
      [
       "2026-12-25",
-      92.83
+      92.93
      ]
     ]
    },
    "BZ=F": {
     "label": "Brent crude (front month)",
     "unit": "USD per barrel",
-    "last": 88.22,
+    "last": 90.8,
     "as_of": "2026-12-24",
-    "chg_1y_pct": 45.5,
-    "chg_1m_pct": -3.5,
+    "chg_1y_pct": 49.7,
+    "chg_1m_pct": -0.7,
     "points": [
      [
       "2025-12-26",
@@ -666,7 +666,7 @@
      ],
      [
       "2026-12-24",
-      88.22
+      90.8
      ]
     ]
    }
@@ -700,5 +700,5 @@
   "market": "ok",
   "rbi_watch": "ok"
  },
- "fetched_at": "2026-12-25 00:56 UTC"
+ "fetched_at": "2026-12-25 09:39 UTC"
 }
