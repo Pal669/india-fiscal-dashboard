@@ -676,6 +676,12 @@
   "feed": "https://www.rbi.org.in/pressreleases_rss.xml",
   "items": [
    {
+    "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
+    "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64256",
+    "date": "Fri, 25 Dec 2026 17:00:00",
+    "first_seen": "2026-12-25 18:01 UTC"
+   },
+   {
     "title": "Auction of State Government Securities",
     "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64255",
     "date": "Thu, 24 Dec 2026 18:45:00",
@@ -686,12 +692,6 @@
     "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64253",
     "date": "Thu, 24 Dec 2026 17:15:00",
     "first_seen": "2026-12-24 18:01 UTC"
-   },
-   {
-    "title": "Treasury Bills: Full Auction Result",
-    "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64246",
-    "date": "Wed, 23 Dec 2026 15:40:00",
-    "first_seen": "2026-12-23 18:22 UTC"
    }
   ]
  },
@@ -700,5 +700,5 @@
   "market": "ok",
   "rbi_watch": "ok"
  },
- "fetched_at": "2026-12-25 09:39 UTC"
+ "fetched_at": "2026-12-25 18:01 UTC"
 }
