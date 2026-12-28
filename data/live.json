@@ -241,10 +241,10 @@
    "INR=X": {
     "label": "USD/INR",
     "unit": "INR per USD",
-    "last": 93.5,
+    "last": 93.48,
     "as_of": "2026-12-28",
     "chg_1y_pct": 4.1,
-    "chg_1m_pct": 1.4,
+    "chg_1m_pct": 1.3,
     "points": [
      [
       "2026-01-02",
@@ -452,17 +452,17 @@
      ],
      [
       "2026-12-28",
-      93.5
+      93.48
      ]
     ]
    },
    "BZ=F": {
     "label": "Brent crude (front month)",
     "unit": "USD per barrel",
-    "last": 88.62,
+    "last": 88.1,
     "as_of": "2026-12-28",
-    "chg_1y_pct": 43.1,
-    "chg_1m_pct": -6.3,
+    "chg_1y_pct": 42.2,
+    "chg_1m_pct": -6.9,
     "points": [
      [
       "2025-12-29",
@@ -666,7 +666,7 @@
      ],
      [
       "2026-12-28",
-      88.62
+      88.1
      ]
     ]
    }
@@ -676,22 +676,16 @@
   "feed": "https://www.rbi.org.in/pressreleases_rss.xml",
   "items": [
    {
-    "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
-    "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64256",
-    "date": "Fri, 25 Dec 2026 17:00:00",
-    "first_seen": "2026-12-25 18:01 UTC"
+    "title": "Auction of Government of India Dated Securities",
+    "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64271",
+    "date": "Mon, 28 Dec 2026 17:50:00",
+    "first_seen": "2026-12-28 21:46 UTC"
    },
    {
-    "title": "Auction of State Government Securities",
-    "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64255",
-    "date": "Thu, 24 Dec 2026 18:45:00",
-    "first_seen": "2026-12-24 18:01 UTC"
-   },
-   {
-    "title": "Auction of 91-Day, 182-Day and 364-Day Treasury Bills",
-    "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64253",
-    "date": "Thu, 24 Dec 2026 17:15:00",
-    "first_seen": "2026-12-24 18:01 UTC"
+    "title": "Conversion/Switch of State Government Securities",
+    "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64270",
+    "date": "Mon, 28 Dec 2026 17:40:00",
+    "first_seen": "2026-12-28 21:46 UTC"
    }
   ]
  },
@@ -700,5 +694,5 @@
   "market": "ok",
   "rbi_watch": "ok"
  },
- "fetched_at": "2026-12-28 10:33 UTC"
+ "fetched_at": "2026-12-28 21:46 UTC"
 }
