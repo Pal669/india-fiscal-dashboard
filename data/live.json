@@ -241,10 +241,10 @@
    "INR=X": {
     "label": "USD/INR",
     "unit": "INR per USD",
-    "last": 93.72,
+    "last": 93.57,
     "as_of": "2026-12-29",
-    "chg_1y_pct": 4.3,
-    "chg_1m_pct": 1.4,
+    "chg_1y_pct": 4.2,
+    "chg_1m_pct": 1.2,
     "points": [
      [
       "2026-01-05",
@@ -452,17 +452,17 @@
      ],
      [
       "2026-12-29",
-      93.72
+      93.57
      ]
     ]
    },
    "BZ=F": {
     "label": "Brent crude (front month)",
     "unit": "USD per barrel",
-    "last": 89.0,
+    "last": 87.92,
     "as_of": "2026-12-29",
-    "chg_1y_pct": 43.7,
-    "chg_1m_pct": -6.7,
+    "chg_1y_pct": 41.9,
+    "chg_1m_pct": -7.9,
     "points": [
      [
       "2025-12-30",
@@ -666,7 +666,7 @@
      ],
      [
       "2026-12-29",
-      89.0
+      87.92
      ]
     ]
    }
@@ -676,16 +676,10 @@
   "feed": "https://www.rbi.org.in/pressreleases_rss.xml",
   "items": [
    {
-    "title": "Auction of Government of India Dated Securities",
-    "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64271",
-    "date": "Mon, 28 Dec 2026 17:50:00",
-    "first_seen": "2026-12-28 21:46 UTC"
-   },
-   {
-    "title": "Conversion/Switch of State Government Securities",
-    "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64270",
-    "date": "Mon, 28 Dec 2026 17:40:00",
-    "first_seen": "2026-12-28 21:46 UTC"
+    "title": "State Government Securities - Full Auction Result",
+    "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64277",
+    "date": "Tue, 29 Dec 2026 16:50:00",
+    "first_seen": "2026-12-29 14:09 UTC"
    }
   ]
  },
@@ -694,5 +688,5 @@
   "market": "ok",
   "rbi_watch": "ok"
  },
- "fetched_at": "2026-12-29 05:10 UTC"
+ "fetched_at": "2026-12-29 14:09 UTC"
 }
