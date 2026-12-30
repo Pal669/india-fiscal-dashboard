@@ -182,33 +182,6 @@
      "2025": 3908963178796.46
     }
    },
-   "FP.CPI.TOTL.ZG": {
-    "label": "CPI inflation",
-    "unit": "%",
-    "data": {
-     "2005": 4.24634362031923,
-     "2006": 5.79652337561633,
-     "2007": 6.37288135593231,
-     "2008": 8.34926704907574,
-     "2009": 10.8823529411764,
-     "2010": 11.9893899204244,
-     "2011": 8.9117933648336,
-     "2012": 9.47899691419792,
-     "2013": 10.0178784746104,
-     "2014": 6.66565671867899,
-     "2015": 4.90697344127249,
-     "2016": 4.94821634062134,
-     "2017": 3.32817337461304,
-     "2018": 3.93882646691642,
-     "2019": 3.72950573539123,
-     "2020": 6.62343677628529,
-     "2021": 5.13140747176363,
-     "2022": 6.69903414079857,
-     "2023": 5.64914318907925,
-     "2024": 4.9530355097366,
-     "2025": 2.39884954182294
-    }
-   },
    "FR.INR.RINR": {
     "label": "Real interest rate",
     "unit": "%",
@@ -241,10 +214,10 @@
    "INR=X": {
     "label": "USD/INR",
     "unit": "INR per USD",
-    "last": 93.71,
+    "last": 93.68,
     "as_of": "2026-12-30",
     "chg_1y_pct": 4.2,
-    "chg_1m_pct": 0.8,
+    "chg_1m_pct": 0.7,
     "points": [
      [
       "2026-01-06",
@@ -452,17 +425,17 @@
      ],
      [
       "2026-12-30",
-      93.71
+      93.68
      ]
     ]
    },
    "BZ=F": {
     "label": "Brent crude (front month)",
     "unit": "USD per barrel",
-    "last": 86.44,
+    "last": 85.25,
     "as_of": "2026-12-30",
-    "chg_1y_pct": 39.6,
-    "chg_1m_pct": -9.6,
+    "chg_1y_pct": 37.7,
+    "chg_1m_pct": -10.9,
     "points": [
      [
       "2025-12-31",
@@ -666,7 +639,7 @@
      ],
      [
       "2026-12-30",
-      86.44
+      85.25
      ]
     ]
    }
@@ -676,10 +649,10 @@
   "feed": "https://www.rbi.org.in/pressreleases_rss.xml",
   "items": [
    {
-    "title": "State Government Securities - Full Auction Result",
-    "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64277",
-    "date": "Tue, 29 Dec 2026 16:50:00",
-    "first_seen": "2026-12-29 14:09 UTC"
+    "title": "Treasury Bills: Full Auction Result",
+    "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64287",
+    "date": "Wed, 30 Dec 2026 14:45:00",
+    "first_seen": "2026-12-30 13:20 UTC"
    }
   ]
  },
@@ -688,5 +661,5 @@
   "market": "ok",
   "rbi_watch": "ok"
  },
- "fetched_at": "2026-12-30 03:59 UTC"
+ "fetched_at": "2026-12-30 13:20 UTC"
 }
