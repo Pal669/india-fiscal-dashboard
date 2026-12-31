@@ -241,10 +241,10 @@
    "INR=X": {
     "label": "USD/INR",
     "unit": "INR per USD",
-    "last": 93.49,
+    "last": 93.58,
     "as_of": "2026-12-31",
-    "chg_1y_pct": 4.1,
-    "chg_1m_pct": 1.3,
+    "chg_1y_pct": 4.2,
+    "chg_1m_pct": 1.4,
     "points": [
      [
       "2026-01-07",
@@ -452,17 +452,17 @@
      ],
      [
       "2026-12-31",
-      93.49
+      93.58
      ]
     ]
    },
    "BZ=F": {
     "label": "Brent crude (front month)",
     "unit": "USD per barrel",
-    "last": 88.89,
+    "last": 89.49,
     "as_of": "2026-12-31",
-    "chg_1y_pct": 46.1,
-    "chg_1m_pct": -6.2,
+    "chg_1y_pct": 47.1,
+    "chg_1m_pct": -5.6,
     "points": [
      [
       "2026-01-02",
@@ -666,7 +666,7 @@
      ],
      [
       "2026-12-31",
-      88.89
+      89.49
      ]
     ]
    }
@@ -676,10 +676,16 @@
   "feed": "https://www.rbi.org.in/pressreleases_rss.xml",
   "items": [
    {
-    "title": "Treasury Bills: Full Auction Result",
-    "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64287",
-    "date": "Wed, 30 Dec 2026 14:45:00",
-    "first_seen": "2026-12-30 13:20 UTC"
+    "title": "Review of Ways and Means Advances to State Governments",
+    "link": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64302",
+    "date": "Thu, 31 Dec 2026 17:45:00",
+    "first_seen": "2026-12-31 19:12 UTC"
+   },
+   {
+    "title": "Result: Conversion/Switch Auction of State Government Securities",
+    "link": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64296",
+    "date": "Thu, 31 Dec 2026 16:30:00",
+    "first_seen": "2026-12-31 19:12 UTC"
    }
   ]
  },
@@ -688,5 +694,5 @@
   "market": "ok",
   "rbi_watch": "ok"
  },
- "fetched_at": "2026-12-31 09:56 UTC"
+ "fetched_at": "2026-12-31 19:12 UTC"
 }
